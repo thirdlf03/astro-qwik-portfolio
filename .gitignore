@@ -1,6 +1,7 @@
 # build output
 dist/
 
+chousa-saisin.md
 # generated types
 .astro/
 
